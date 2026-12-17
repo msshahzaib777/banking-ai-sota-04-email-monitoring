@@ -26,13 +26,13 @@ LLM classifiers reach above 90% on phishing benchmarks, but newer work shows old
 
 | Year | Paper | Key point | Tag |
 |---|---|---|---|
-| 2025 | LLM-PEA: phishing email analysis under prompt injection, text refinement and multilingual attacks, [arXiv 2512.10104](https://arxiv.org/abs/2512.10104) | Above 90% detection; LLM detectors are themselves attackable | [V] |
+| 2025 | Hasan et al., "Phishing Email Detection Using Large Language Models" (LLM-PEA framework), [arXiv 2512.10104](https://arxiv.org/abs/2512.10104) | Above 90% detection; LLM detectors are themselves attackable | [V] |
 | 2025 | E-PhishGen, AISec '25, [arXiv 2509.01791](https://arxiv.org/abs/2509.01791) | Phishing detection "still unsolved"; new 16.6k email, 3-language dataset | [V] |
 | 2025 | Eilertsen et al., LLM intent-based phishing classification, [arXiv 2506.14337](https://arxiv.org/abs/2506.14337) | Threat categories beyond binary | [V] |
 | 2025 | Lee, "Enhancing Phishing Email Identification with LLMs", [arXiv 2502.04759](https://arxiv.org/abs/2502.04759) | Compares four LLMs, analyses false positives | [V] |
 | 2025 | Rosati and Aldini, NLP + ML + LLM phishing detection, [CEUR-WS Vol-4198](https://ceur-ws.org/Vol-4198/paper1.pdf) | Hybrid pipeline | [V] |
 | 2024 | ChatSpamDetector, [arXiv 2402.18093](https://arxiv.org/abs/2402.18093) | LLM with reasoning for phishing | [V] |
-| 2024 | LLM-generated spear phishing at a university, [arXiv 2401.09727](https://arxiv.org/abs/2401.09727) | Detector F1 98.96 | [V] |
+| 2024 | "Lateral Phishing With Large Language Models: A Large Organization Comparative Study", [arXiv 2401.09727](https://arxiv.org/abs/2401.09727) | Detector F1 98.96 | [V] |
 
 ## 5. Case studies
 
